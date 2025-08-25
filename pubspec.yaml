@@ -1,0 +1,108 @@
+name: com_uikit
+description: UIKit platform.
+version: 0.0.1
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+  flutter: ">=1.17.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.9
+  lottie: ^3.1.3
+  shimmer: ^3.0.0
+  styled_widget: ^0.4.0+3
+  flutter_screenutil: ^5.9.3
+  functional_widget_annotation: ^0.10.0
+  flutter_styled_toast: ^2.2.1
+  hooks_riverpod: ^2.1.3
+  flutter_hooks: ^0.20.5
+  diacritic: ^0.1.3
+  dropdown_button2: ^2.3.9
+  cached_network_image: ^3.2.0
+  equatable: ^2.0.5
+  dotted_border: ^2.1.0
+  flutter_staggered_grid_view: ^0.7.0
+  photo_manager: ^3.6.0
+  
+
+  #chat
+  # flutter_chat_types: ^3.6.2
+  flutter_link_previewer: ^3.2.2
+  flutter_parsed_text: ^2.2.1
+  url_launcher: ^6.1.10
+  scroll_to_index: ^3.0.1
+  diffutil_dart: ^4.0.0
+  visibility_detector: ^0.4.0+2
+  cloud_firestore: ^5.5.0
+  cupertino_icons: ^1.0.2
+  # firebase_auth: ^4.4.0
+  firebase_core: ^3.8.0
+  file_picker: ^8.1.4
+  image_picker: ^1.0.0
+  mime: ^2.0.0
+  open_filex: ^4.3.2
+
+dev_dependencies:
+  freezed: ^2.2.0
+  flutter_lints: ^5.0.0
+  
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter.
+
+flutter:
+  uses-material-design: true
+
+  # Enable generation of localized Strings from arb files.
+  generate: true
+
+  assets:
+    # Add assets from the images directory to the application.
+    - assets/icons/
+    - assets/lotties/
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/inter/Inter-Black.ttf
+        - asset: assets/fonts/inter/Inter-Thin.ttf
+        - asset: assets/fonts/inter/Inter-Light.ttf
+          weight: 200
+        - asset: assets/fonts/inter/Inter-ExtraLight.ttf
+          weight: 200
+        - asset: assets/fonts/inter/Inter-Regular.ttf
+          weight: 300
+        - asset: assets/fonts/inter/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/inter/Inter-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/inter/Inter-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/inter/Inter-ExtraBold.ttf
+          weight: 900
+    - family: WindSong
+      fonts:
+        - asset: assets/fonts/windsong/WindSong-Medium.ttf
+        - asset: assets/fonts/windsong/WindSong-Medium.ttf
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/nunito/Nunito-Black.ttf
+        - asset: assets/fonts/nunito/Nunito-Light.ttf
+          weight: 200
+        - asset: assets/fonts/nunito/Nunito-ExtraLight.ttf
+          weight: 200
+        - asset: assets/fonts/nunito/Nunito-Regular.ttf
+          weight: 300
+        - asset: assets/fonts/nunito/Nunito-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/nunito/Nunito-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/nunito/Nunito-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/nunito/Nunito-ExtraBold.ttf
+          weight: 900
+  # For details regarding fonts in packages, see
+  # https://flutter.dev/custom-fonts/#from-packages
